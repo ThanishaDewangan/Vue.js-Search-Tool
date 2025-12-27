@@ -4,15 +4,15 @@ A modern, responsive search tool UI built with Vue.js 3, featuring modular compo
 
 ## Features
 
-- 🔍 **Dynamic Search**: Real-time search with debouncing to optimize API calls
-- 🧩 **Modular Components**: Reusable components (SearchBar, SearchResultsItem, SearchResultList, Loader)
-- ✨ **Smooth Animations**: Vue transitions for fade-in/fade-out and slide effects
-- 📱 **Responsive Design**: Works seamlessly on desktop and mobile devices
-- ♿ **Accessible**: Keyboard navigation and ARIA labels for better accessibility
-- 🎨 **Modern UI**: Clean, minimal design inspired by modern web applications
-- 🌙 **Dark Mode**: Toggle between light and dark themes with system preference detection
-- ♾️ **Infinite Scrolling**: Automatically load more results as you scroll
-- 🖼️ **Unsplash API Integration**: Optional real API integration for image search
+-  **Dynamic Search**: Real-time search with debouncing to optimize API calls
+-  **Modular Components**: Reusable components (SearchBar, SearchResultsItem, SearchResultList, Loader)
+-  **Smooth Animations**: Vue transitions for fade-in/fade-out and slide effects
+-  **Responsive Design**: Works seamlessly on desktop and mobile devices
+-  **Accessible**: Keyboard navigation and ARIA labels for better accessibility
+-  **Modern UI**: Clean, minimal design inspired by modern web applications
+-  **Dark Mode**: Toggle between light and dark themes with system preference detection
+-  **Infinite Scrolling**: Automatically load more results as you scroll
+-  **Unsplash API Integration**: Optional real API integration for image search
 
 ## Project Structure
 
@@ -248,4 +248,8 @@ MIT License
 ## Author
 
 Built as a Vue.js Frontend Developer Assignment
+
+## Drive Video Link 
+
+https://drive.google.com/file/d/10GaCNYS2NtnbHH9u9juz0AOB01fszue9/view?usp=sharing
 
